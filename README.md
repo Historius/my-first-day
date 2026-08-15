@@ -6,3 +6,4 @@
 - Изучить основы Git и GitHub
 - Освоить frontend (HTML, CSS, JS)
 - Перейти к backend и базам данных
+123456
